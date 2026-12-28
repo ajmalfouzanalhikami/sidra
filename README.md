@@ -1,7 +1,7 @@
 # Sidra (സിദ്റ)
 
 Independent premium website for women, under The Rushd Institute for Islamic Studies.
-Built from the Manara women section content (102 articles). Manara itself is unchanged.
+Built from the Manara women section content (123 articles). Manara itself is unchanged.
 
 ## Structure
 - `index.html` home: Sidra Circle, daily dua, 4 courses, categories, search, tracker note, about Rushd
