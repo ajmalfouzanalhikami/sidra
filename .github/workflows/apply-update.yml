@@ -1,7 +1,7 @@
 name: apply-update
 on:
   push:
-    paths: ['site*.zip']
+    paths: ['site*.zip', '.github/workflows/apply-update.yml']
 permissions:
   contents: write
 jobs:
