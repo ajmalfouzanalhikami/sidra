@@ -1,10 +1,10 @@
 # Sidra (സിദ്റ)
 
-Independent premium website for women, under The Rushd Institute for Islamic Studies.
-Built from the Manara women section content (123 articles). Manara itself is unchanged.
+Premium website for women.
+Built from the Manara women section content (129 articles). Manara itself is unchanged.
 
 ## Structure
-- `index.html` home: Sidra Circle, daily dua, 4 courses, categories, search, tracker note, about Rushd
+- `index.html` home: Sidra Circle, daily dua, 4 courses, categories, search, tracker note, founder
 - `articles/index.html` all articles with client side search, grouped by category
 - `articles/<slug>/index.html` one page per article
 - `courses/index.html` 4 women courses with lesson links, exam and 90 percent certificate note
@@ -12,7 +12,7 @@ Built from the Manara women section content (123 articles). Manara itself is unc
 
 ## Deploy
 Static site, no build step. Upload the folder as is to Cloudflare Pages, GitHub Pages or any static host.
-Suggested project name: `sidra` (for example sidra.pages.dev if available).
+Live at https://sidra-women.pages.dev/.
 Regenerate with `~/workspace/sites/sidra-build.py` after Manara women content changes.
 
 ## Notes
