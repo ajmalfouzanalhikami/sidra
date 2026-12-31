@@ -1,0 +1,22 @@
+name: Apply site update
+on:
+  push:
+    branches: [main]
+    paths: ['site-*.zip']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -e
+          for z in site-*.zip; do unzip -o "$z"; rm "$z"; done
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "Sidra WhatsApp button"
+          git push
